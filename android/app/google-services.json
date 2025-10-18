@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "815555255783",
+    "project_id": "cinelibreplus",
+    "storage_bucket": "cinelibreplus.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815555255783:android:b1f14f1132678876f4b142",
+        "android_client_info": {
+          "package_name": "com.cinelibreplus.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk1-8R09xiRHSopm3ptLQNyVKNf4CJGcw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
